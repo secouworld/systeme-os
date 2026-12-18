@@ -7,6 +7,10 @@
 ## Description
 Outils utilitaires pour l’administration et l’observation des systèmes.
 
+## Guide disponible
+
+[Découvrir Debian sans installer immédiatement](docs/DECOUVRIR-DEBIAN.md) : préparation, vérification de l'image et précautions.
+
 ## Domaines / Métiers / Consoles concernés
 - Systèmes d’exploitation et administration système
 
@@ -20,7 +24,7 @@ Outils utilitaires pour l’administration et l’observation des systèmes.
 - `assets/` : emplacement de ressources (Autre)
 
 ## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+Guide Debian disponible; les outils de diagnostic restent prévus.
 
 ## Classement et suivi
 
@@ -42,5 +46,5 @@ Outils utilitaires pour l’administration et l’observation des systèmes.
 
 ## Statut
 
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
+Le guide ci-dessus est disponible; les outils listés restent prévus.
 Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
